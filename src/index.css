@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #18233b; background: #f6f8fc; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f6f8fc; }
+h1,h2,h3,h4 { font-family: 'Manrope', sans-serif; letter-spacing: -.035em; }
+button,input,select,textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #dcdcff; }
+.page-wrap { max-width: 1440px; margin: 0 auto; padding: 34px 42px 56px; }
+.card { background: white; border: 1px solid #edf0f6; border-radius: 18px; box-shadow: 0 10px 32px rgba(31,45,85,.045); }
+.btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:9px; background:#5b5ce2; color:white; border-radius:11px; padding:12px 17px; font-weight:700; transition:.2s; }
+.btn-primary:hover { background:#4849c9; transform:translateY(-1px); }
+.btn-soft { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:#f0f0ff; color:#5556d5; border-radius:11px; padding:11px 15px; font-weight:700; }
+.input { width:100%; border:1px solid #e5e9f1; background:#fbfcfe; border-radius:10px; padding:12px 13px; outline:none; color:#18233b; }
+.input:focus { border-color:#7778eb; box-shadow:0 0 0 3px #eeeeff; }
+.label { display:block; font-size:13px; font-weight:700; color:#4b5670; margin-bottom:7px; }
+.eyebrow { color:#6869df; font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+.muted { color:#7c879e; }
+.pill { display:inline-flex; align-items:center; gap:5px; border-radius:999px; padding:5px 9px; font-size:11px; font-weight:700; background:#f0f1ff; color:#5b5ce2; }
+.sidebar-link { display:flex; align-items:center; gap:12px; padding:11px 13px; border-radius:11px; color:#7b8499; font-size:13px; font-weight:600; transition:.15s; }
+.sidebar-link:hover,.sidebar-link.active { background:#f0f0ff; color:#5556d5; }
+.progress { height:7px; border-radius:99px; background:#eef0f6; overflow:hidden; }
+.progress > span { display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,#6a6be8,#8a8bf2); }
+@media(max-width:900px){ .page-wrap{padding:24px 20px 42px} }
